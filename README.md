@@ -206,9 +206,3 @@ pytest -q
 ```
 
 ---
-
-如果你愿意，我下一步可以再给你补一份：
-
-- `.env.example`（可直接复制填写）
-- `start_backend.bat` / `start_mcp.bat`（Windows 一键启动）
-- 一份“FastAPI/SSE/MCP 学习任务清单（7天版）”
