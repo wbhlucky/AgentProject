@@ -1,0 +1,13 @@
+chat_model_name: qwen3-max
+chat_model_temperature: 0
+embedding_model_name: text-embedding-v4
+RETRIEVE: retrieve
+GRADE_DOCUMENTS: grade_documents
+GENERATE: generate
+WEBSEARCH: websearch
+TOOLS: tools
+# config/rag.yml (在文件末尾添加)
+rerank_model_name: "gte-rerank"
+rerank_top_k: 10   # 初始检索（海选）的数量
+rerank_top_n: 3    # 重排后（精选）保留的数量，这个传给生成模型
+use_rerank: true   # 开关

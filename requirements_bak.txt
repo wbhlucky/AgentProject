@@ -1,0 +1,37 @@
+# =============================
+# Agent项目 - 运行依赖清单
+# =============================
+# 说明：
+# 1) 这是基于当前代码导入与运行路径整理的“最小可运行集”。
+# 2) 若你后续升级 LangChain 生态，建议整组升级并回归测试。
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-dotenv>=1.0.1
+slowapi>=0.1.9
+prometheus-client>=0.20.0
+
+# MCP server
+fastmcp>=2.0.0
+
+# LLM / RAG 生态
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-chroma>=0.1.0
+langchain-text-splitters>=0.3.0
+langgraph>=0.2.0
+langchain-tavily>=0.1.0
+chromadb>=0.5.0
+
+# 检索/重排
+rank-bm25>=0.2.2
+sentence-transformers>=3.0.0
+transformers>=4.40.0
+
+# 通用工具
+requests>=2.32.0
+PyYAML>=6.0.1
+
+# 测试
+pytest>=8.0.0

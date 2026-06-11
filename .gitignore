@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment
+.env
+
+# Logs
+logs/
+*.log
+
+# Vector DB
+chroma_db/
+
+# Test Cache
+.pytest_cache/
+
+# Build
+build/
+dist/

@@ -1,0 +1,13 @@
+collection_name: agent
+# config/chroma.yml
+persist_directory: "D:/Users/Administrator/Desktop/Agent项目/chroma_db"
+k: 3
+data_path: "D:/Users/Administrator/Desktop/Agent项目/data"
+md5_hex_store: md5_txt
+allow_knowledge_type:
+  - ".txt"
+  - ".pdf"
+
+chunk_size: 200
+chunk_overlap: 20
+separators: ["\n\n", "\n", "。", "?", "!", ".", "?", "!", " ", ""]

@@ -1,0 +1,37 @@
+﻿# =============================
+# Agent椤圭洰 - 杩愯渚濊禆娓呭崟
+# =============================
+# 璇存槑锛?
+# 1) 杩欐槸鍩轰簬褰撳墠浠ｇ爜瀵煎叆涓庤繍琛岃矾寰勬暣鐞嗙殑鈥滄渶灏忓彲杩愯闆嗏€濄€?
+# 2) 鑻ヤ綘鍚庣画鍗囩骇 LangChain 鐢熸€侊紝寤鸿鏁寸粍鍗囩骇骞跺洖褰掓祴璇曘€?
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-dotenv>=1.0.1
+slowapi>=0.1.9
+prometheus-client>=0.20.0
+
+# MCP server
+fastmcp>=2.0.0
+
+# LLM / RAG 鐢熸€?
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-chroma>=0.1.0
+langchain-text-splitters>=0.3.0
+langgraph>=0.2.0
+langchain-tavily>=0.1.0
+chromadb>=0.5.0
+
+# 妫€绱?閲嶆帓
+rank-bm25>=0.2.2
+sentence-transformers>=3.0.0
+transformers>=4.40.0
+
+# 閫氱敤宸ュ叿
+requests>=2.32.0
+PyYAML>=6.0.1
+
+# 娴嬭瘯
+pytest>=8.0.0
